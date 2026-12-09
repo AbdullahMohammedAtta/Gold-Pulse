@@ -9,6 +9,16 @@
 
 ---
 
+## Demo Video
+
+<p align="center">
+  <a href="https://youtube.com/shorts/tlIs4OMlv7w?feature=share">
+    <img src="https://img.youtube.com/vi/tlIs4OMlv7w/maxresdefault.jpg" alt="GoldPulse demo video" width="420" />
+  </a>
+</p>
+
+---
+
 ## Problem Statement & Value Proposition
 
 Tracking physical gold investments and market movements often involves fragmented tools and manual math:
